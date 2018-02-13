@@ -1,3 +1,8 @@
+**Feb 13th**
+diff between process and pool (looks like memory can be an issue when using process - puts all tasks to memory)
+https://www.ellicium.com/python-multiprocessing-pool-process/
+https://stackoverflow.com/questions/31711378/python-multiprocessing-how-to-know-to-use-pool-or-process
+
 **Tutorials:**
 http://sebastianraschka.com/Articles/2014_multiprocessing.html
  - theory
